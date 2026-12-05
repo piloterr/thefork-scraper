@@ -281,7 +281,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `ratings.tripadvisor` | object |  |
 | `currency` | string |  |
 | `avg_price` | integer |  |
-| `description` | object |  |
+| `description` | null |  |
 | `geolocation` | object |  |
 
 ## TheFork Search API
