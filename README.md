@@ -8,15 +8,15 @@
 
 The **Piloterr TheFork Scraper API** lets you extract public data from TheFork as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **TheFork Restaurant API** — Extract a full TheFork restaurant profile from a restaurant page URL, including ratings, tags, photo gallery, opening hours, and AI review summaries via browser rendering.
-- **TheFork Search API** — Search TheFork restaurants from a full search or city URL and retrieve ratings, cuisine, prices, availability, review summaries, and pagination via browser rendering.
+- **TheFork Restaurant API** — TheFork restaurant API: get a restaurant profile by URL, with ratings, cuisine, average price, address, photos, opening hours and AI review summaries.
+- **TheFork Search API** — TheFork search API: list restaurants from a TheFork search or city URL, with ratings, cuisine, average price, address, booking and pagination.
 
 Use it for price tracking, review and reputation monitoring, local market research or logistics tracking.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [TheFork Restaurant API](#thefork-restaurant-api) | `/v2/thefork/restaurant` | 200 | Extract a full TheFork restaurant profile from a restaurant page URL, including ratings, tags, photo gallery, opening hours, and AI review summaries via browser rendering. |
-| [TheFork Search API](#thefork-search-api) | `/v2/thefork/search` | 200 | Search TheFork restaurants from a full search or city URL and retrieve ratings, cuisine, prices, availability, review summaries, and pagination via browser rendering. |
+| [TheFork Restaurant API](#thefork-restaurant-api) | `/v2/thefork/restaurant` | 200 | TheFork restaurant API |
+| [TheFork Search API](#thefork-search-api) | `/v2/thefork/search` | 200 | TheFork search API |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## TheFork Restaurant API
 
-Extract a full TheFork restaurant profile from a restaurant page URL, including ratings, tags, photo gallery, opening hours, and AI review summaries via browser rendering.
+TheFork restaurant API: get a restaurant profile by URL, with ratings, cuisine, average price, address, photos, opening hours and AI review summaries.
 
 `GET | POST https://api.piloterr.com/v2/thefork/restaurant` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -286,7 +286,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## TheFork Search API
 
-Search TheFork restaurants from a full search or city URL and retrieve ratings, cuisine, prices, availability, review summaries, and pagination via browser rendering.
+TheFork search API: list restaurants from a TheFork search or city URL, with ratings, cuisine, average price, address, booking and pagination.
 
 `GET | POST https://api.piloterr.com/v2/thefork/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -515,6 +515,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
 - **One API key, hundreds of sources** — TheFork plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
+- **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
 ## FAQ
 
